@@ -1,3 +1,5 @@
+All the program are in java language
+
 Problem-1 Output are 
 Enter 1st Number:12
 Enter 2nd Number:12
